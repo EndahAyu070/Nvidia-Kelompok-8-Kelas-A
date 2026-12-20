@@ -80,14 +80,6 @@ npm.cmd run build
 
 > Catatan: Build Vite menggunakan `laravel-vite-plugin/fonts` (Bunny Fonts `Instrument Sans`), sehingga membutuhkan koneksi internet saat menjalankan `npm.cmd run build`.
 
-## Daftar Dokumentasi
-
-- `LAPORAN-PERBAIKAN-LANJUTAN.md` — rincian perbaikan prioritas 1–6, daftar migration, dan hasil pengujian terverifikasi.
-- `PANDUAN-PENERAPAN.md` — langkah penerapan aman ke project lokal.
-- `PANDUAN-PENGGUNAAN.md` — alur penggunaan Admin, Vendor, dan Publik.
-- `CHECKLIST-UJI-FUNGSI.md` — checklist uji fungsi yang sudah dan belum diuji.
-- `PANDUAN-STYLE-CODING.md` — standar penulisan kode.
-
 ## Catatan Keamanan
 
 - Paket ZIP tidak menyertakan `.env`, `vendor`, `node_modules`, cache, log, database lokal, maupun token/password.
